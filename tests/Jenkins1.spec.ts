@@ -1,0 +1,16 @@
+import {test, expect} from "@playwright/test"
+test("Test1", async({page})=>
+{
+console.log("First test");
+await page.goto("https://www.google.com");
+console.log(await page.title());
+await expect(page).toHaveTitle("Google");
+})
+
+test("Test2", async({page})=>
+{
+console.log("Second test");
+await page.goto("https://www.google.com");
+console.log(await page.title());
+await expect(page).toHaveTitle("Google");
+})
